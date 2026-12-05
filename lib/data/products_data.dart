@@ -1,0 +1,86 @@
+import 'package:flutter/material.dart';
+import '../models/product.dart';
+
+/// Local product list (no backend / API / database).
+const List<Product> productsData = [
+  Product(
+    id: 1,
+    name: 'Wireless Headphones',
+    price: 1500,
+    category: 'Electronics',
+    icon: Icons.headphones,
+    color: Colors.indigo,
+  ),
+  Product(
+    id: 2,
+    name: 'Smart Watch',
+    price: 2800,
+    category: 'Electronics',
+    icon: Icons.watch,
+    color: Colors.teal,
+  ),
+  Product(
+    id: 3,
+    name: 'Smartphone',
+    price: 12000,
+    category: 'Electronics',
+    icon: Icons.smartphone,
+    color: Colors.blue,
+  ),
+  Product(
+    id: 4,
+    name: 'Camera',
+    price: 9500,
+    category: 'Electronics',
+    icon: Icons.camera_alt,
+    color: Colors.deepPurple,
+  ),
+  Product(
+    id: 5,
+    name: 'T-Shirt',
+    price: 450,
+    category: 'Fashion',
+    icon: Icons.checkroom,
+    color: Colors.orange,
+  ),
+  Product(
+    id: 6,
+    name: 'Shopping Bag',
+    price: 1200,
+    category: 'Fashion',
+    icon: Icons.shopping_bag,
+    color: Colors.pink,
+  ),
+  Product(
+    id: 7,
+    name: 'Keyboard',
+    price: 1800,
+    category: 'Accessories',
+    icon: Icons.keyboard,
+    color: Colors.cyan,
+  ),
+  Product(
+    id: 8,
+    name: 'Mouse',
+    price: 700,
+    category: 'Accessories',
+    icon: Icons.mouse,
+    color: Colors.green,
+  ),
+  Product(
+    id: 9,
+    name: 'Table Lamp',
+    price: 950,
+    category: 'Home',
+    icon: Icons.lightbulb,
+    color: Colors.amber,
+  ),
+  Product(
+    id: 10,
+    name: 'Water Bottle',
+    price: 350,
+    category: 'Home',
+    icon: Icons.local_drink,
+    color: Colors.lightBlue,
+  ),
+];
